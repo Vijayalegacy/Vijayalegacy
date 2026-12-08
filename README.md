@@ -1,10 +1,10 @@
-## Hi there 👋
+## Hey, I'm Vijaya! 👋
 
 <!--
 **Vijayalegacy/Vijayalegacy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-
+**Always curious, always learning, always building.** ✨
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm an IT student who loves learning, experimenting, and building new things.
+
+- 🐍 Have worked on 2 Python projects.
+- ☕ Exploring Java and strengthening my programming fundamentals.
+- 💻 Practicing DSA and problem-solving.
+- 🌐 Currently exploring Web Development.
+- 🚀 Interested in hackathons, case studies, and entrepreneurship.
+- 🎨 Enjoy designing and bringing creative ideas to life.
